@@ -1,0 +1,28 @@
+body {
+    background: linear-gradient(to bottom right, #180227, #19161b);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Main */
+#christina_img {
+    width: 12rem;
+    margin-left: 1rem;
+    float: right;
+    border-radius: 1rem;
+    filter: grayscale(100%);
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    display: flex;
+    gap: 4rem;
+}
+
+/* Text styling*/
+a {
+    color: #af7ed4;
+}
