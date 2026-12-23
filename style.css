@@ -12,6 +12,9 @@ body {
 }
 
 /* Main */
+#sub_header {
+    font-size: 1.5rem;
+}
 #christina_img {
     width: 12rem;
     margin-left: 1rem;
