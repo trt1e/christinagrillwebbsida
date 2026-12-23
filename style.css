@@ -17,16 +17,16 @@ body {
     margin-left: 1rem;
     float: right;
     border-radius: 1rem;
-    filter: grayscale(100%);
+    /*filter: grayscale(100%);*/
 }
-@media (width <= 56rem) {
+@media (width <= 48rem) {
     #christina_img {
-        width: 8rem;
+        width: 10rem;
     }
 }
 @media (width <= 30rem) {
     #christina_img {
-        width: 6rem;
+        width: 8rem;
     }
 }
 @media (width <= 20rem) {
@@ -40,9 +40,4 @@ footer {
     width: 100%;
     display: flex;
     gap: 4rem;
-}
-
-/* Text styling*/
-a {
-    color: #af7ed4;
 }
