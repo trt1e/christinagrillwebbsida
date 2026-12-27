@@ -38,6 +38,31 @@ body {
     }
 }
 
+/* Float button */
+#email_button {
+  background-color: #178622;
+  color: #ffffff;
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 1000;
+  padding: 0.6rem 1.1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0.2rem 2rem rgb(0, 0, 0, 0.5);
+  transition: 0.2s;
+}
+
+#email_button:hover {
+  background-color: #0e6116;
+  transform: translateY(-0.1rem);
+}
+
+
+
 /* Footer */
 footer {
     width: 100%;
